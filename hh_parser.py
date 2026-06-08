@@ -19,7 +19,7 @@ import yaml
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UAS = [
-    'hh-vacancy-parser/1.0 (gorosromannf07@gmail.com)',
+    'hh-vacancy-parser/1.0 (andrewyunev@gmail.com)',
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
     '(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
 ]
